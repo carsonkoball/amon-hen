@@ -17,10 +17,7 @@ FMS_SEARCH_URL = "https://www.state.gov/arms-sales-congressional-notifications"
 
 # Data
 FMS_HEADERS = {
-    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
 }
 
-FMS_PARAMS = {
-    "coll_filter_month": None,
-    "coll_filter_year": None
-}
+FMS_PARAMS = {"coll_filter_month": None, "coll_filter_year": None}

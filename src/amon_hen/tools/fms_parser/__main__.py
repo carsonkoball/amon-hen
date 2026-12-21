@@ -4,6 +4,7 @@ from datetime import date, datetime
 from . import config
 from .fms_parser import run
 
+
 def _valid_year_month(value):
     try:
         return datetime.strptime(value, "%Y-%m").date()
@@ -11,6 +12,7 @@ def _valid_year_month(value):
         raise argparse.ArgumentTypeError(
             f"Invalid date: '{value}'. Expected format: YYYY-MM."
         )
+
 
 def main():
     # CLI arguments
