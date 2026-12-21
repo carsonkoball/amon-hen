@@ -59,6 +59,10 @@ Monitors the Federal Risk and Authorization Management Program (FedRAMP) marketp
 - Tracks new, removed, and modified advisors
 - Archives advisor listings locally
 
+### fms_parser
+Monitors the U.S. Department of State Foreign Military Sales (FMS) Congressional Notifications page.
+- Parses foreign military sales notification information
+
 ### ftc_etn_parser
 Monitors the Federal Trade Commission (FTC) Early Termination Notices (ETN) database.
 - Parses early termination notice information
