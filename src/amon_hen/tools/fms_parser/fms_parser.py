@@ -22,7 +22,7 @@ class Notice:
     bureau: str
     tags: list
     transmittal: str
-    link: str
+    notice_link: str
 
     @property
     def as_dict(self) -> dict:
@@ -76,14 +76,14 @@ def _process_fms_notice(fms_link):
     ]
 
     result = Notice(
-        title=soup.find("h1").get_text(strip=True),
+        title=soup.find("h1").get_text(strip=True).split("–", 1)[1].strip(),
         location=soup.find("h1").get_text(strip=True).split("–")[0].strip(),
         date=datetime.strptime(date_string, "%B %d, %Y"),
         release_type=soup.find(class_="doctype-meta").get_text(strip=True),
         bureau=soup.find(class_="article-meta__author-bureau").get_text(strip=True),
         tags=[tag.get_text(strip=True) for tag in tags_list.find_all("a")],
         transmittal="".join(transmittal_paragraphs).strip(),
-        link=fms_link,
+        notice_link=fms_link,
     )
 
     return result

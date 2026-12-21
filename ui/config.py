@@ -36,6 +36,11 @@ SCRIPTS = [
         "slug": "fedramp_tracker",
     },
     {
+        "name": "FMS Parser",
+        "description": "Monitors the U.S. Department of State Foreign Military Sales (FMS) Congressional Notifications page.",
+        "slug": "fms_parser",
+    },
+    {
         "name": "FTC ETN Parser",
         "description": "Monitors the Federal Trade Commission (FTC) Early Termination Notices (ETN) database.",
         "slug": "ftc_etn_parser",

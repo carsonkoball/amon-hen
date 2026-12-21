@@ -139,16 +139,16 @@ amon-hen/
 │           │   ├── __main__.py
 │           │   ├── config.py
 │           │   └── fcc_els_parser.py
-│           ├── fms_parser/
-│           │   ├── __init__.py
-│           │   ├── __main__.py
-│           │   ├── config.py
-│           │   └── fms_parser.py
 │           ├── fedramp_tracker/
 │           │   ├── __init__.py
 │           │   ├── __main__.py
 │           │   ├── config.py
 │           │   └── fedramp_tracker.py
+│           ├── fms_parser/
+│           │   ├── __init__.py
+│           │   ├── __main__.py
+│           │   ├── config.py
+│           │   └── fms_parser.py
 │           ├── ftc_etn_parser/
 │           │   ├── __init__.py
 │           │   ├── __main__.py
@@ -169,6 +169,7 @@ amon-hen/
 │   │   ├── dow_parser.py
 │   │   ├── fcc_els_parser.py
 │   │   ├── fedramp_tracker.py
+│   │   ├── fms_parser.py
 │   │   ├── ftc_etn_parser.py
 │   │   └── navy_sbir_sttr_parser.py
 │   ├── routes/
@@ -186,6 +187,7 @@ amon-hen/
 │   │   ├── dow_parser.html
 │   │   ├── fcc_els_parser.html
 │   │   ├── fedramp_tracker.html
+│   │   ├── fms_parser.html
 │   │   ├── ftc_etn_parser.html
 │   │   └── navy_sbir_sttr_parser.html
 │   ├── config.py
@@ -252,6 +254,7 @@ pip install -r requirements.txt
 - [x] Update blue_list_tracker to use new list source
 - [x] Modify fcc_els_parser to utilize a search date range
 - [x] Add fedramp_tracker to UI
+- [x] Add fms_parser to UI
 - [ ] Update file_tracker to utilize Tracker system
 	
 ### New Additions
@@ -261,6 +264,7 @@ pip install -r requirements.txt
 - [x] Add a tool example document
 - [x] Add DIU solution tracker capability
 - [x] Add FTC Early Termination parser capability
+- [x] Add FMS parser capability
 - [ ] Add Army xTech Competition tracker capability
 - [ ] Add tool examples to README
 - [ ] Add LinkedIn tracker capability

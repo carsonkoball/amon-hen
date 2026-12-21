@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}
+	Amon Hen UI - {{ title }}
+{% endblock %}
+
+{% block content %}
+	<section>
+		<div class="section-title">
+			<h2>Input Parameters</h2>
+		</div>
+		<div class="section-content">
+			<form method="POST">
+				<div class="parameter">
+					<label for="search_date">Search</label><br>
+					<input
+						type="month"
+						id="search_date"
+						name="search_date"
+						value="{{ search_date.isoformat() }}"
+					>
+				</div>
+				<button type="submit">
+					Run
+				</button>
+			</form>
+		</div>
+	</section>
+	<section>
+		<div class="section-title">
+			<h2>Output</h2>
+		</div>
+		<div class="section-content">
+			{% if results is none %}
+			
+				<p> No output yet. </p>
+			
+			{% elif results == [] %}
+			
+				<p>No notices found on {{ search_date.strftime("%B") }} of {{ search_date.year }}.</p>
+				
+			{% else %}
+
+				{% for result in results %}
+				
+					<div class="output-entry">
+						<p><b>{{ result.date.strftime("%B") }} {{ result.date.day }}, {{ result.date.year }} Notice:</b> {{ result.title }}</p>
+						<ul>
+							<li><p><b>Location:</b> {{ result.location }}</p></li>
+							<li><p><b>Transmittal:</b> {{ result.transmittal }}</p></li>
+							<li><p><b>Tags:</b></p>
+								<ul>
+									
+									{% for tag in result.tags %}
+									
+										<li><p>{{ tag }}<p></li>
+									
+									{% endfor %}
+										
+								</ul>
+							</li>	
+							<li><p><b>Bureau:</b> {{ result.bureau }}</p></li>
+							<li><p><b>Release Type:</b> {{ result.release_type }}</p></li>
+							<li><p><b>Notice Link:</b> <a href="{{ result.notice_link }}" target="_blank">{{ result.notice_link }}</a></p></li>
+						</ul>
+					</div>
+
+				{% endfor %}
+
+			{% endif %}
+		</div>
+	</section>
+{% endblock %}
