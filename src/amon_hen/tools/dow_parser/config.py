@@ -33,6 +33,7 @@ AWARD_PHRASES = [
     "are receiving modifications",
     "are sharing",
     "being awarded",
+    "has awarded",
     "has been awarded",
     "have been awarded",
     "have each been awarded",
@@ -79,7 +80,7 @@ AWARD_CODES = [
 
 # Patterns for award sections
 AWARD_PATTERNS = [
-    (r"^(?!correction:)", r",*\s*" + "(?:" + "|".join(AWARD_PHRASES) + ")"),
+    (r"^(?!CORRECTION:)", r",*\s*" + "(?:" + "|".join(AWARD_PHRASES) + ")"),
     # https://www.war.gov/News/Contracts/Contract/Article/4483936/contracts-for-may-12-2026/
     (r"is awarding a.*?contract.*?to.*?companies: ", r". Technical"),
     # https://www.war.gov/News/Contracts/Contract/Article/4364107/contracts-for-dec-18-2025/
@@ -96,9 +97,10 @@ CORRECTION_PATTERNS = [
     ),
     (r".*?contract.*?awarded.*?to ", r"(?:(,)? on|, for|, incorrectly)"),
     # https://www.war.gov/News/Contracts/Contract/Article/4406926/contracts-for-feb-13-2026/
+    # https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/
     (
-        r"^",
-        r", contract announced on",
+        r"^(?:CORRECTION:\s*)?",
+        r"(?:, contract announced on|, modification.*?award)",
     ),
     # https://www.war.gov/News/Contracts/Contract/Article/4660152/contracts-for-nov-25-2026/
     (
@@ -110,8 +112,7 @@ CORRECTION_PATTERNS = [
 # Patterns for update sections
 UPDATE_PATTERNS = [
     (
-        # r"^(?:update:)?\s*",
-        r"^update:\s*",
+        r"^(?:UPDATE:\s*)?",
         r",*\s*" + "(?:" + "|".join(UPDATE_PHRASES) + ")",
     )
 ]
