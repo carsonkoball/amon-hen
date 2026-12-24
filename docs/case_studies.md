@@ -7,6 +7,7 @@
 * [DoW Parser](#dow-parser)
 	* [Castellum, Inc. - LIIS CMDS MAC IDIQ](#castellum-inc---liis-cmds-mac-idiq)
 	* [Castellum, Inc. - SeaPort-NxG Modification](#castellum-inc---seaport-nxg-modification)
+	* [Ondas Inc. - C-UAS IDIQ](#ondas-inc---c-uas-idiq)
 * [FCC ELS Parser](#fcc-els-parser)
 	* [Ocean Power Technologies, Inc. - Anduril & U.S. Coast Guard](#ocean-power-technologies-inc---anduril--us-coast-guard)
 	* [Qorvo - Amazon Prime Air UWB](#qorvo---amazon-prime-air-uwb)
@@ -42,6 +43,16 @@ On August 31, 2026, [Castellum Inc. announced](https://investors.castellumus.com
 > VIENNA, Va., Aug. 31, 2026 (GLOBE NEWSWIRE) -- Castellum, Inc. (NYSE-American: CTM) (“Castellum,” “CTM,” or the “Company”), a cybersecurity, electronic warfare, and software services company focused on the federal government, today announced that its Global Technology and Management Resources, Inc. (“GTMR”) subsidiary has been awarded a $32.8 million modification to its existing cost-plus-fixed-fee order supporting the Naval Air Systems Command (“NAVAIR”) Program Office 290 (“PMA-290”) Special Missions. The modification expands the order’s scope and increases its total contract ceiling to $136.2 million.
 
 The announcement made by the Department of War preceded the announcement made by Castellum Inc. by approximately five days.
+
+### Ondas Inc. - C-UAS IDIQ
+
+On December 17, 2026, the [Department of War announced](https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/) ([mirror](https://web.archive.org/web/20261217222847/https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/)) that Dzyne Technologies LLC, a subsidiary of Ondas Inc., was awarded a $500 million firm-fixed-price, indefinite-delivery/indefinite-quantity (IDIQ), with work expected to conclude on December 16, 2029.
+
+On December 24, 2026, [Ondas Inc. announced](https://ir.ondas.com/press-releases/detail/347/ondas-dzyne-technologies-awarded-u-s-army-counter-uas) ([mirror](https://web.archive.org/web/20261224223613/https://ir.ondas.com/press-releases/detail/347/ondas-dzyne-technologies-awarded-u-s-army-counter-uas)) the following:
+
+> WEST PALM BEACH, FL / ACCESS Newswire / December 24, 2026 / Ondas Inc. (Nasdaq:ONDS) today announced that the U.S. Army Contracting Command has awarded DZYNE Technologies, now doing business as Ondas Sentinel, a firm-fixed-price, indefinite-delivery/indefinite-quantity (IDIQ) contract with a ceiling of $500 million for commercial counter-unmanned aircraft systems (C-UAS), including systems designed to counter small drones.
+
+The announcement made by the Department of War preceded the announcement made by Castellum Inc. by approximately seven days.
 
 ## FCC ELS Parser
 
