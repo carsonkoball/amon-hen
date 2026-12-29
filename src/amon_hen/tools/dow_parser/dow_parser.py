@@ -61,7 +61,7 @@ def _get_daily_links(start_date, end_date, search_term):
             end_date_year=end_date_year,
         )
 
-        params = {"Search": search_term.replace(" ", "+"), "Page": page}
+        params = {"Search": f'"{search_term.replace(" ", "+")}"', "Page": page}
 
         response = http_get(
             url=search_url, params=params, headers=config.SEARCH_HEADERS
