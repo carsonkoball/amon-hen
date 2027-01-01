@@ -128,3 +128,12 @@ def safe_json(response: requests.Response) -> Any:
     except ValueError:
         logger.error("Invalid JSON response from %s", response.url)
         return None
+
+
+def clear_session() -> None:
+    """
+    Clear all cookies from the shared session while preserving connection pooling.
+    """
+    _session.cookies.clear()
+
+    logger.debug("HTTP session cookies cleared")

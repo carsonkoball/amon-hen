@@ -6,7 +6,7 @@ import logging
 from bs4 import BeautifulSoup
 
 from . import config
-from amon_hen.common.http import http_get, http_post
+from amon_hen.common import http
 from amon_hen.common.log_config import setup_logging
 
 # Logging setup
@@ -307,7 +307,8 @@ def _get_form(form_link):
     """
     Initiate GET request for specified form link and return response as text.
     """
-    response = http_get(url=form_link, headers=config.ELS_HEADERS)
+    http.clear_session()
+    response = http.http_get(url=form_link, headers=config.ELS_HEADERS)
 
     if response is None or not response.ok:
         logger.error("Failed to fetch form page: %s", form_link)
@@ -387,13 +388,15 @@ def _get_search(start_date, end_date):
 
     # Continue iterating the search results until the end is reached
     while True:
-        response = http_post(
+        http.clear_session()
+        response = http.http_post(
             url=config.ELS_SEARCH_URL,
             headers=config.ELS_HEADERS,
             data=payload,
         )
 
         response = response.text
+
         soup = BeautifulSoup(markup=response, features="html.parser")
 
         listings = soup.find(attrs={"name": "rsTable"})
