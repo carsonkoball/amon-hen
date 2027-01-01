@@ -392,7 +392,7 @@ def _get_search(start_date, end_date):
             headers=config.ELS_HEADERS,
             data=payload,
         )
-        print(response)
+
         response = response.text
         soup = BeautifulSoup(markup=response, features="html.parser")
 
